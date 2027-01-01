@@ -1,0 +1,18 @@
+# Contractor Quote Generator
+
+> Free contractor quote generator: add line items, markup, tax and deposit, then print or save as PDF. No signup, no upload; estimate only.
+
+## Core tool
+
+- [Contractor Quote Generator](https://gor6710.github.io/contractor-quote-generator/): the browser-based quote builder with worked examples and FAQ.
+
+## Legal and contact
+
+- [Contact](https://gor6710.github.io/contractor-quote-generator/contact/)
+- [Refund policy](https://gor6710.github.io/contractor-quote-generator/refund/)
+- [Terms of use](https://gor6710.github.io/contractor-quote-generator/terms/)
+- [Privacy policy](https://gor6710.github.io/contractor-quote-generator/privacy/)
+
+## Status
+
+A Pro pack is planned at $19 one-time for later, but it is not yet available and no payment is taken on this site. The tool produces an estimate only — not a binding quote, and not legal or tax advice.
