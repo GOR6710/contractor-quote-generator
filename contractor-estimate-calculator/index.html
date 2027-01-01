@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contractor Estimate Calculator — Free, Line by Line</title>
+  <meta name="description" content="How a contractor estimate calculator adds up: the line-by-line formula, rounding order and a worked example, with a link to the free browser calculator.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://gor6710.github.io/contractor-quote-generator/contractor-estimate-calculator/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Contractor Estimate Calculator — Free, Line by Line">
+  <meta property="og:description" content="How a contractor estimate calculator adds up: the line-by-line formula, rounding order and a worked example, with a link to the free browser calculator.">
+  <meta property="og:url" content="https://gor6710.github.io/contractor-quote-generator/contractor-estimate-calculator/">
+  <meta property="og:site_name" content="Contractor Quote Generator">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Contractor Estimate Calculator — Free, Line by Line">
+  <meta name="twitter:description" content="How a contractor estimate calculator adds up: the line-by-line formula, rounding order and a worked example, with a link to the free browser calculator.">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+.inner-article h1 { font-size: clamp(2rem, 5vw, 3.3rem); margin-bottom: 16px; }
+.inner-article code { font-family: var(--mono); font-size: 0.92em; background: var(--paper); padding: 1px 4px; border-radius: 4px; }
+.inner-article .example-prompt code { background: transparent; padding: 0; font-size: inherit; }
+.inner-article blockquote { margin: 16px 0; padding: 4px 16px; border-left: 3px solid var(--accent); background: var(--panel); border-radius: 0 10px 10px 0; }
+.inner-article blockquote p { margin: 10px 0; }
+.inner-article hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+.inner-article .example-prompt { white-space: pre-wrap; overflow-wrap: anywhere; }
+.footer-legal { margin-top: 10px; font-size: 13px; line-height: 1.7; }
+.footer-legal a { color: var(--accent); }
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you calculate a contractor estimate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For each line, multiply quantity by unit price, then add that line's markup and round to cents. Sum the line totals to get the subtotal, apply the tax rate to the subtotal, and add the tax to get the total. The deposit is a percentage of the total; the balance is the total minus the deposit. The example above works through every step."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a contractor cost calculator or contractor bid calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Those names usually describe a tool that does the same line-by-line arithmetic: quantity × unit price per line, markup on each line, tax on the subtotal and a deposit taken from the total. The inputs on this page are the same ones the browser tool uses. It cannot tell you whether your prices are right for your market."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use the construction estimate calculator method for any trade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The method is not tied to one trade: the line description names the task and the unit can be job, hour, day, each or sq ft. Local tax, licensing and insurance rules are still your responsibility; check with a qualified professional for your situation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the calculator include markup, tax and deposit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Markup is applied to each line, tax to the subtotal, and the deposit to the total after tax. The balance is the total minus the deposit. The 20%, 8.25% and 25% values in the sample are assumptions for illustration, not advice on your rates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the total from a contractor estimate calculator a binding quote?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. This site produces an estimate only — not a binding quote, and not legal or tax advice. Whether you turn an estimate into a binding offer depends on your agreement and local law; have a qualified professional check anything you plan to rely on as a contract."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <span class="wordmark">Contractor Quote Generator</span>
+      <nav aria-label="On this page">
+        <a href="#how-the-estimate-is-calculated">How it works</a>
+        <a href="#what-you-enter">What you enter</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <article class="prose inner-article">
+<h1>Contractor Estimate Calculator</h1>
+<p>A contractor estimate calculator works line by line: multiply each task's quantity by its unit price, add that line's markup, sum the line totals, add tax to the subtotal, subtract the deposit from the total, and the result is the balance. The formula and worked numbers below show each step.</p>
+<p>Last updated: January 1, 2027</p>
+<h2 id="how-the-estimate-is-calculated">How the estimate is calculated</h2>
+<p>A contractor estimate calculator turns a list of tasks into a total. Each line needs a quantity, a unit, a unit price and a markup. The tool multiplies quantity by unit price, adds that line's markup, and rounds the line total to cents. It then adds the line totals into a subtotal, applies the tax rate, adds the tax to get the total, takes the deposit percentage from the total, and shows the balance.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Step</th><th scope="col">What it uses</th><th scope="col">Calculation</th><th scope="col">Sample result</th></tr></thead><tbody><tr><td>Line 1</td><td>3 each at $150.00 with 20% markup</td><td>3 × $150.00 × 1.20</td><td>$540.00</td></tr><tr><td>Line 2</td><td>2 each at $89.99 with 0% markup</td><td>2 × $89.99 × 1.00</td><td>$179.98</td></tr><tr><td>Subtotal</td><td>Sum of the two line totals</td><td>$540.00 + $179.98</td><td>$719.98</td></tr><tr><td>Tax</td><td>8.25% of the subtotal</td><td>$719.98 × 0.0825 = $59.39835, rounded half-up</td><td>$59.40</td></tr><tr><td>Total</td><td>Subtotal plus tax</td><td>$719.98 + $59.40</td><td>$779.38</td></tr><tr><td>Deposit</td><td>25% of the total</td><td>$779.38 × 0.25 = $194.845, rounded half-up</td><td>$194.85</td></tr><tr><td>Balance</td><td>Total minus deposit</td><td>$779.38 − $194.85</td><td>$584.53</td></tr></tbody></table></div>
+<p>These are the sample Electrical numbers used elsewhere on the site. Prices are sample only, and the tax and deposit rates are assumptions. A different job uses the same rows; only the values change.</p>
+<h2 id="what-you-enter">What you enter</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Input</th><th scope="col">What it controls</th><th scope="col">Notes</th></tr></thead><tbody><tr><td>Quantity</td><td>How many units the line covers</td><td>Greater than 0.</td></tr><tr><td>Unit</td><td>How the quantity is measured</td><td>job, hour, day, each or sq ft.</td></tr><tr><td>Unit price (USD)</td><td>The price for one unit</td><td>Sample prices are for illustration, not market rates.</td></tr><tr><td>Markup (%)</td><td>Added to quantity × unit price for that line</td><td>0–500; each line can be different.</td></tr><tr><td>Tax rate (%)</td><td>Applied to the subtotal</td><td>0–30 in the tool; a local assumption, not tax advice.</td></tr><tr><td>Deposit (%)</td><td>Share of the total taken up front</td><td>0–100; applied to the total after tax.</td></tr><tr><td>Issue date and valid for (days)</td><td>Sets the validity date</td><td>1–365 days; valid until = issue date plus this many days.</td></tr><tr><td>Business name, client name, project, notes, line description</td><td>Text printed on the quote</td><td>The line description is required.</td></tr></tbody></table></div>
+<p>Those inputs are the same 13 fields the browser tool uses: business name, client name, project, issue date, validity days, tax rate, deposit, notes, line description, quantity, unit, unit price and markup.</p>
+<h2 id="choosing-the-unit-and-the-markup">Choosing the unit and the markup</h2>
+<p>The unit tells the reader how to check quantity × unit price. Use job for a fixed piece of work, hour for time-based labour, day for a day rate, each for countable items, and sq ft for a measured surface. Keep one unit per line; if a line mixes labour and materials, split it into two lines.</p>
+<p>Markup is not the same as margin. A 20% markup on a $100 line adds $20 and makes the line total $120; the margin on that line is $20 ÷ $120, about 16.7%. The tool uses markup because the field is a markup percentage, applied to quantity × unit price before the line totals are summed.</p>
+<h2 id="rounding-and-order-of-operations">Rounding and order of operations</h2>
+<ul><li>Each line total is rounded to the nearest cent (half-up) after its markup is applied.</li><li>The subtotal is the sum of the rounded line totals.</li><li>Tax is calculated on the subtotal and rounded once.</li><li>The total is the subtotal plus the rounded tax.</li><li>The deposit is calculated on the total and rounded once.</li><li>The balance is the total minus the rounded deposit.</li><li>The validity date is the issue date plus the validity days: 2027-01-01 plus 30 days is 2027-01-31.</li></ul>
+<p>Changing an input changes the result but not this order. Amounts are in USD.</p>
+<h2 id="checking-the-result">Checking the result</h2>
+<p>Two sums make a quick check: the subtotal plus the tax should equal the total, and the deposit plus the balance should equal the total. With the sample numbers, $719.98 + $59.40 = $779.38 and $194.85 + $584.53 = $779.38. If either sum misses, one of the inputs or a rounding step is wrong.</p>
+<p>The validity date can be checked by counting forward from the issue date. A 30-day validity starting 2027-01-01 ends 2027-01-31. The tool works with calendar dates, not a fixed month length.</p>
+<h2 id="before-you-send-the-estimate">Before you send the estimate</h2>
+<ul><li>Check the scope and every line description against the work you will actually do.</li><li>Check quantity, unit price and markup line by line; one missing zero changes the total.</li><li>Confirm that the tax rate, deposit percentage and validity period reflect your own decisions.</li><li>Keep the estimate-only and not-legal-or-tax-advice sentence on the quote you send.</li></ul>
+<h2 id="what-this-calculator-does-not-do">What this calculator does not do</h2>
+<ul><li>It does not check whether your unit prices match your market, your costs or your profit target.</li><li>It does not decide which taxes, licenses or insurance apply to your work.</li><li>It does not create a binding quote or provide legal or tax advice.</li><li>It does not schedule staged payments: the quote has one deposit and one balance. Other payment terms belong in the notes.</li><li>It does not save a draft across a refresh; refreshing clears the form in the browser tool.</li></ul>
+<h2 id="check-the-math-with-a-complete-example">Check the math with a complete example</h2>
+<p>The <a href="../contractor-quote-example/">contractor quote example</a> shows the full printed quote and the calculations in table form. Compare your rows with it if a total looks wrong.</p>
+<h2 id="faq">Frequently asked questions</h2>
+
+<details>
+  <summary>How do you calculate a contractor estimate?</summary>
+  <p>For each line, multiply quantity by unit price, then add that line's markup and round to cents. Sum the line totals to get the subtotal, apply the tax rate to the subtotal, and add the tax to get the total. The deposit is a percentage of the total; the balance is the total minus the deposit. The example above works through every step.</p>
+</details>
+
+<details>
+  <summary>What is a contractor cost calculator or contractor bid calculator?</summary>
+  <p>Those names usually describe a tool that does the same line-by-line arithmetic: quantity × unit price per line, markup on each line, tax on the subtotal and a deposit taken from the total. The inputs on this page are the same ones the browser tool uses. It cannot tell you whether your prices are right for your market.</p>
+</details>
+
+<details>
+  <summary>Can I use the construction estimate calculator method for any trade?</summary>
+  <p>Yes. The method is not tied to one trade: the line description names the task and the unit can be job, hour, day, each or sq ft. Local tax, licensing and insurance rules are still your responsibility; check with a qualified professional for your situation.</p>
+</details>
+
+<details>
+  <summary>Does the calculator include markup, tax and deposit?</summary>
+  <p>Yes. Markup is applied to each line, tax to the subtotal, and the deposit to the total after tax. The balance is the total minus the deposit. The 20%, 8.25% and 25% values in the sample are assumptions for illustration, not advice on your rates.</p>
+</details>
+
+<details>
+  <summary>Is the total from a contractor estimate calculator a binding quote?</summary>
+  <p>No. This site produces an estimate only — not a binding quote, and not legal or tax advice. Whether you turn an estimate into a binding offer depends on your agreement and local law; have a qualified professional check anything you plan to rely on as a contract.</p>
+</details>
+<h2 id="open-the-free-calculator">Open the free calculator</h2>
+<p>If you would rather not work through the arithmetic by hand, open the <a href="../">free contractor quote generator</a>. It runs in your browser, applies the rules above and lets you print or save the quote as a PDF. No signup is needed, and nothing is uploaded. It produces an estimate only — not a binding quote, and not legal or tax advice.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+<p>Independent tool. <strong>Estimate only — not a binding quote, and not legal or tax advice.</strong> Sample amounts on this page are illustrative only and not market rates; check the tax, licensing and insurance rules that apply to your work.</p>
+<p class="footer-legal">
+  <a href="../contact/">Contact</a> ·
+  <a href="../refund/">Refund policy</a> ·
+  <a href="../terms/">Terms of use</a> ·
+  <a href="../privacy/">Privacy policy</a> ·
+  <a href="mailto:gordenguohaochun@gmail.com">gordenguohaochun@gmail.com</a>
+</p>
+    </div>
+  </footer>
+</body>
+</html>

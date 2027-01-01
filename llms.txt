@@ -6,6 +6,12 @@
 
 - [Contractor Quote Generator](https://gor6710.github.io/contractor-quote-generator/): the browser-based quote builder with worked examples and FAQ.
 
+## Guides
+
+- [Contractor Quote Template](https://gor6710.github.io/contractor-quote-generator/contractor-quote-template/): a fill-in quote layout with a printable template and how to fill it in.
+- [Contractor Quote Example](https://gor6710.github.io/contractor-quote-generator/contractor-quote-example/): a full worked quote example, from line items to subtotal, tax, deposit and balance.
+- [Contractor Estimate Calculator](https://gor6710.github.io/contractor-quote-generator/contractor-estimate-calculator/): the line-by-line method for estimating a job total, with worked calculations.
+
 ## Legal and contact
 
 - [Contact](https://gor6710.github.io/contractor-quote-generator/contact/)

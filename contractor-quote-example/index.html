@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contractor Quote Example — Line Items, Tax, Deposit</title>
+  <meta name="description" content="A contractor quote example with line items, markup, tax, deposit and a balance. See how each line adds up, then build your own quote free.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://gor6710.github.io/contractor-quote-generator/contractor-quote-example/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Contractor Quote Example — Line Items, Tax, Deposit">
+  <meta property="og:description" content="A contractor quote example with line items, markup, tax, deposit and a balance. See how each line adds up, then build your own quote free.">
+  <meta property="og:url" content="https://gor6710.github.io/contractor-quote-generator/contractor-quote-example/">
+  <meta property="og:site_name" content="Contractor Quote Generator">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Contractor Quote Example — Line Items, Tax, Deposit">
+  <meta name="twitter:description" content="A contractor quote example with line items, markup, tax, deposit and a balance. See how each line adds up, then build your own quote free.">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+.inner-article h1 { font-size: clamp(2rem, 5vw, 3.3rem); margin-bottom: 16px; }
+.inner-article code { font-family: var(--mono); font-size: 0.92em; background: var(--paper); padding: 1px 4px; border-radius: 4px; }
+.inner-article .example-prompt code { background: transparent; padding: 0; font-size: inherit; }
+.inner-article blockquote { margin: 16px 0; padding: 4px 16px; border-left: 3px solid var(--accent); background: var(--panel); border-radius: 0 10px 10px 0; }
+.inner-article blockquote p { margin: 10px 0; }
+.inner-article hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+.inner-article .example-prompt { white-space: pre-wrap; overflow-wrap: anywhere; }
+.footer-legal { margin-top: 10px; font-size: 13px; line-height: 1.7; }
+.footer-legal a { color: var(--accent); }
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I calculate a contractor quote?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply each line's quantity by its unit price, add that line's markup, and round the line total to cents. Add the line totals to get the subtotal, apply the tax rate to the subtotal, then add the tax to get the total. The deposit is a percentage of the total, and the balance is the total minus the deposit. The example above shows each step."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between an estimate and a contractor quote?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The words are not used in exactly the same way everywhere. An estimate is often a calculated approximation, while a quote is often an offer on stated terms. Whether either one binds you depends on your agreement and local law. This site produces an estimate only — not a binding quote, and not legal or tax advice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is markup added to each line or to the whole total?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In this example and in the browser tool, markup is added to each line: quantity × unit price × (1 + markup ÷ 100). Each line can have its own markup. The marked-up line totals are then added into the subtotal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the deposit taken from the total including tax?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In this example the deposit is 25% of the total after tax, so the balance is the other 75% of that total. A deposit percentage is a business choice, not a rule for every contractor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What can I change in this contractor estimate example?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Replace the business details, scope, line items, prices, tax, deposit and validity with your own. A contractor estimate example for another trade changes the units and rates, but keeps the same rows: line items, subtotal, tax, total, deposit and balance. The sample prices and tax are assumptions, not market rates."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <span class="wordmark">Contractor Quote Generator</span>
+      <nav aria-label="On this page">
+        <a href="#the-full-example-quote">Full example</a>
+        <a href="#how-the-line-items-are-calculated">How it adds up</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <article class="prose inner-article">
+<h1>Contractor Quote Example</h1>
+<p>A contractor quote example shows how a finished estimate is built: each task carries a quantity, unit, unit price and markup; the line totals add up to a subtotal; tax is added; a deposit comes out of the total; and the rest is the balance. The example below uses an electrical job.</p>
+<p>Last updated: January 1, 2027</p>
+<h2 id="the-full-example-quote">The full example quote</h2>
+<p>This is the Electrical sample used by the browser tool, set with a 30-day validity, an 8.25% tax rate and a 25% deposit. The amounts are sample prices only, not market rates; the tax rate and deposit are assumptions, and local rules and your own terms may differ.</p>
+<pre class="example-prompt"><code class="language-text">Example Electric Co.
+Client: Example client
+Project: Kitchen and living room electrical update
+Issue date: 2027-01-01
+Valid until: 2027-01-31
+
+1. Replace receptacles
+   3 each × $150.00 = $450.00
+   Markup 20% = $90.00
+   Line total = $540.00
+2. Install ceiling fan
+   2 each × $89.99 = $179.98
+   Markup 0% = $0.00
+   Line total = $179.98
+
+Subtotal = $540.00 + $179.98 = $719.98
+Tax (8.25%) = $719.98 × 0.0825 = $59.39835 → $59.40 (rounded to cents, half-up)
+Total = $719.98 + $59.40 = $779.38
+Deposit (25%) = $779.38 × 0.25 = $194.845 → $194.85 (rounded to cents, half-up)
+Balance = $779.38 − $194.85 = $584.53
+
+Sample prices only — not market rates.
+Estimate only — not a binding quote, and not legal or tax advice.</code></pre>
+<p>The format also works as a contractor estimate example or a construction estimate example: change the trade and the line items, and the same headings still show how the total was reached.</p>
+<h2 id="how-the-line-items-are-calculated">How the line items are calculated</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Line</th><th scope="col">Quantity × unit price</th><th scope="col">Markup</th><th scope="col">Line total</th></tr></thead><tbody><tr><td>Replace receptacles</td><td>3 each × $150.00 = $450.00</td><td>20% = $90.00</td><td>$540.00</td></tr><tr><td>Install ceiling fan</td><td>2 each × $89.99 = $179.98</td><td>0% = $0.00</td><td>$179.98</td></tr></tbody></table></div>
+<p>Markup is applied to each line before the lines are added together. The first line adds 20% of $450.00, which is $90.00; the second line has no markup. Each line total is rounded to the nearest cent at this point.</p>
+<h2 id="from-subtotal-to-balance">From subtotal to balance</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Step</th><th scope="col">Formula</th><th scope="col">Working</th><th scope="col">Result</th></tr></thead><tbody><tr><td>Subtotal</td><td>sum of the line totals</td><td>$540.00 + $179.98</td><td>$719.98</td></tr><tr><td>Tax</td><td>subtotal × tax rate</td><td>$719.98 × 8.25% = $59.39835, rounded half-up</td><td>$59.40</td></tr><tr><td>Total</td><td>subtotal + tax</td><td>$719.98 + $59.40</td><td>$779.38</td></tr><tr><td>Deposit</td><td>total × deposit rate</td><td>$779.38 × 25% = $194.845, rounded half-up</td><td>$194.85</td></tr><tr><td>Balance</td><td>total − deposit</td><td>$779.38 − $194.85</td><td>$584.53</td></tr></tbody></table></div>
+<p>The quote stays valid for 30 days from the issue date: 2027-01-01 plus 30 calendar days is 2027-01-31. The tax and deposit rates are assumptions for the example, not suggestions for your business.</p>
+<p>Rounding happens at the line totals, then again on the tax and the deposit. The tool stores amounts in cents and rounds half-up at each of those points, so the printed numbers can be checked with a calculator: tax is taken on the rounded subtotal, and the deposit is taken on the rounded total. A fraction of a cent is never carried into the next step.</p>
+<h2 id="the-13-fields-behind-the-example">The 13 fields behind the example</h2>
+<p>The browser tool uses 13 fields. Here is how each one appears in this quote:</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Field</th><th scope="col">Value in the example</th></tr></thead><tbody><tr><td>Business name</td><td>Example Electric Co.</td></tr><tr><td>Client name</td><td>Example client</td></tr><tr><td>Project</td><td>Kitchen and living room electrical update</td></tr><tr><td>Issue date</td><td>2027-01-01</td></tr><tr><td>Valid for (days)</td><td>30, giving a validity date of 2027-01-31</td></tr><tr><td>Tax rate (%)</td><td>8.25 (example assumption)</td></tr><tr><td>Deposit (%)</td><td>25 (example assumption)</td></tr><tr><td>Notes</td><td>Final price may change if scope changes.</td></tr><tr><td>Description</td><td>Replace receptacles; Install ceiling fan</td></tr><tr><td>Quantity</td><td>3; 2</td></tr><tr><td>Unit</td><td>each; each</td></tr><tr><td>Unit price (USD)</td><td>$150.00; $89.99 (sample prices only)</td></tr><tr><td>Markup (%)</td><td>20; 0</td></tr></tbody></table></div>
+<p>The tool applies markup to each line, tax to the subtotal, and the deposit to the total after tax. The balance is the total minus the deposit. Amounts are shown in USD.</p>
+<p>The field names above are the ones the browser tool uses. Keep the same order when you copy the example into a spreadsheet: header fields first, then the line items, then the totals and notes. A reader who can match every number to a field can check the quote without asking you to explain it.</p>
+<h2 id="what-the-example-assumes">What the example assumes</h2>
+<ul><li><strong>The prices are samples.</strong> They are not market rates or a guide to what you should charge.</li><li><strong>The tax rate is an assumption.</strong> Local tax rules vary, and the example does not decide what applies to your work.</li><li><strong>The deposit is an assumption.</strong> 25% of the total after tax is a choice for this example, not a rule for every contractor.</li><li><strong>The scope is limited.</strong> Drywall repair, permits, disposal and other items are not in the example unless a line says so.</li><li><strong>The result is an estimate.</strong> The page and the browser tool produce an estimate only — not a binding quote, and not legal or tax advice.</li></ul>
+<h2 id="what-the-finished-quote-shows">What the finished quote shows</h2>
+<p>A finished quote should let a client answer four questions: what is included, what each line costs, how the total was reached, and how long the price stands. This example answers them in order. The scope names the two rooms and the excluded drywall work; each line shows quantity, unit, unit price and markup; the totals show every step; and the validity date shows when the price ends. If any of those answers is missing, add it before you send the quote.</p>
+<h2 id="turn-the-example-into-your-own-quote">Turn the example into your own quote</h2>
+<ol><li><strong>Replace the header.</strong> Put in your business details, the client, the project title, the issue date and the validity period.</li><li><strong>Rewrite the scope.</strong> Describe what is included and what is excluded in your own words.</li><li><strong>Replace the line items.</strong> Use one line per task with a quantity, a unit (job, hour, day, each or sq ft), a unit price and a markup.</li><li><strong>Set the tax and deposit.</strong> Enter the rates you have decided to use, not the ones in this example.</li><li><strong>Check the arithmetic.</strong> Keep the order shown above: line total, subtotal, tax, total, deposit, then balance.</li><li><strong>Label it.</strong> Keep the estimate-only sentence on the quote you send.</li></ol>
+<p>For a blank version, copy the <a href="../contractor-quote-template/">contractor quote template</a>. To work through your own numbers, use the method in the <a href="../contractor-estimate-calculator/">contractor estimate calculator</a>. Both pages use the same rounding order as the example.</p>
+<h2 id="faq">Frequently asked questions</h2>
+
+<details>
+  <summary>How do I calculate a contractor quote?</summary>
+  <p>Multiply each line's quantity by its unit price, add that line's markup, and round the line total to cents. Add the line totals to get the subtotal, apply the tax rate to the subtotal, then add the tax to get the total. The deposit is a percentage of the total, and the balance is the total minus the deposit. The example above shows each step.</p>
+</details>
+
+<details>
+  <summary>What is the difference between an estimate and a contractor quote?</summary>
+  <p>The words are not used in exactly the same way everywhere. An estimate is often a calculated approximation, while a quote is often an offer on stated terms. Whether either one binds you depends on your agreement and local law. This site produces an estimate only — not a binding quote, and not legal or tax advice.</p>
+</details>
+
+<details>
+  <summary>Is markup added to each line or to the whole total?</summary>
+  <p>In this example and in the browser tool, markup is added to each line: quantity × unit price × (1 + markup ÷ 100). Each line can have its own markup. The marked-up line totals are then added into the subtotal.</p>
+</details>
+
+<details>
+  <summary>Is the deposit taken from the total including tax?</summary>
+  <p>In this example the deposit is 25% of the total after tax, so the balance is the other 75% of that total. A deposit percentage is a business choice, not a rule for every contractor.</p>
+</details>
+
+<details>
+  <summary>What can I change in this contractor estimate example?</summary>
+  <p>Replace the business details, scope, line items, prices, tax, deposit and validity with your own. A contractor estimate example for another trade changes the units and rates, but keeps the same rows: line items, subtotal, tax, total, deposit and balance. The sample prices and tax are assumptions, not market rates.</p>
+</details>
+<h2 id="build-it-in-the-browser">Build it in the browser</h2>
+<p>To fill in your own line items and have the totals calculated for you, open the <a href="../">free contractor quote generator</a>. It runs in your browser and prints or saves the quote as a PDF. No signup is needed, and nothing is uploaded. It produces an estimate only — not a binding quote, and not legal or tax advice.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+<p>Independent tool. <strong>Estimate only — not a binding quote, and not legal or tax advice.</strong> Sample amounts on this page are illustrative only and not market rates; check the tax, licensing and insurance rules that apply to your work.</p>
+<p class="footer-legal">
+  <a href="../contact/">Contact</a> ·
+  <a href="../refund/">Refund policy</a> ·
+  <a href="../terms/">Terms of use</a> ·
+  <a href="../privacy/">Privacy policy</a> ·
+  <a href="mailto:gordenguohaochun@gmail.com">gordenguohaochun@gmail.com</a>
+</p>
+    </div>
+  </footer>
+</body>
+</html>
