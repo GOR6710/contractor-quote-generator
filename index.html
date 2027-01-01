@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contractor Quote Generator — Free, No Signup</title>
+  <meta name="description" content="Free contractor quote generator: add line items, markup, tax and deposit, then print or save as PDF. No signup, no upload; estimate only.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://gor6710.github.io/contractor-quote-generator/">
+  <meta name="theme-color" content="#f4f1e8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contractor Quote Generator — Free, No Signup">
+  <meta property="og:description" content="Free contractor quote generator: add line items, markup, tax and deposit, then print or save as PDF. No signup, no upload; estimate only.">
+  <meta property="og:site_name" content="Contractor Quote Generator">
+  <meta property="og:url" content="https://gor6710.github.io/contractor-quote-generator/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Contractor Quote Generator — Free, No Signup">
+  <meta name="twitter:description" content="Free contractor quote generator: add line items, markup, tax and deposit, then print or save as PDF. No signup, no upload; estimate only.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2733'/%3E%3Cpath d='M18 18h28v8H26v8h16v8H26v8h-8V18z' fill='%23f4f1e8'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Contractor Quote Generator",
+        "description": "Build an itemized contractor quote in your browser with line items, markup, tax and deposit. Free to use; nothing is uploaded; estimate only.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any (web browser)",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "dateModified": "2027-01-01",
+        "featureList": [
+          "itemized line items",
+          "markup, tax and deposit",
+          "six trade examples with sample prices",
+          "print or save as PDF through the browser",
+          "nothing uploaded"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this contractor quote generator free? Do I need an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is free to use now, and no account or signup is needed. A Pro pack is planned at a one-time price for later, but it is not yet available; the planned price is shown in the Pro pack section. This page takes no payment and does not collect your email."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the quote legally binding? Is this legal or tax advice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The result is an estimate only — not a binding quote, and not legal or tax advice. Check local licensing, insurance and tax requirements, and have a qualified professional check anything you plan to send to a client."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should a contractor quote include?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A clear scope, line items with quantity, unit and unit price, labour and materials separated where useful, markup, tax, deposit, a validity date and any payment terms. The table above walks through each part."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does my data go? Does it upload my client's details?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing is uploaded. The form runs in this browser tab; client names, prices and notes stay on this device. Refreshing or closing the tab clears everything — print or save the quote if you need a copy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are the preset prices market rates?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The six trade examples use sample prices only — not market rates. They are starting points; edit every quantity and price for your own job."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I edit the line items, tax rate, deposit and markup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Add or remove line items, and edit descriptions, quantities, units, prices and markup before you print. You can also change the tax rate, deposit, validity period and notes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the quote written by a language model?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Every total is simple arithmetic on the numbers you enter; the tool does not use a language model, an API or any network request."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it create a PDF file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It prints through your browser. Use the Print or save as PDF option in your browser's print dialog to keep a copy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it save my work if I refresh the page?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. This version does not store data: refreshing or closing the tab clears the form. Print or save the quote first if you need to keep it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What trades are the examples for?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cleaning, plumbing, electrical, landscaping, painting and moving. Each example has at least two line items, and every price is a sample."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#builder">Skip to the quote builder</a>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <span class="wordmark">Contractor Quote Generator</span>
+      <nav aria-label="Page sections">
+        <a href="#builder">Builder</a>
+        <a href="#how">How to write a quote</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Free · No signup · Nothing uploaded</p>
+      <h1 id="page-title">Contractor Quote Generator</h1>
+      <p class="lede">Turn a job into a clear, itemized quote. Enter the client and project, add lines for labour and materials, set your markup, tax, deposit and validity, then check the totals and print. Everything runs in this browser tab — nothing is uploaded — and refreshing clears the form.</p>
+      <p class="smallprint"><strong>Estimate only — not a binding quote, and not legal or tax advice.</strong></p>
+      <section id="answer" class="answer" aria-label="What this tool does">
+        <p>Build an itemized contractor quote in your browser: enter the client and project, add line items with quantities, units, prices and markup, then set tax, deposit and validity. Totals are calculated for you, and you can print or save the quote as a PDF through your browser's print dialog. Free, no signup, nothing uploaded; data stays in this tab and refresh clears it. Estimate only — not a binding quote, and not legal or tax advice.</p>
+        <p class="updated">Last updated: <time datetime="2027-01-01">2027-01-01</time></p>
+      </section>
+    </section>
+
+    <section id="builder" class="builder" aria-labelledby="builder-title">
+      <h2 id="builder-title">Build the quote</h2>
+      <p class="section-intro">Fill in what you know. Numbers can be edited at any time; nothing is saved.</p>
+
+      <div class="builder-grid">
+        <form id="quote-form" class="panel form" aria-labelledby="builder-title" novalidate>
+          <h3>Start from a trade example</h3>
+          <p class="hint">Six starting points for common jobs. Sample prices only — not market rates. Every line, quantity and price can be edited.</p>
+
+          <div class="preset-buttons" role="group" aria-label="Trade examples">
+            <button type="button" class="btn-ghost preset" data-preset="cleaning">Cleaning</button>
+            <button type="button" class="btn-ghost preset" data-preset="plumbing">Plumbing</button>
+            <button type="button" class="btn-ghost preset" data-preset="electrical">Electrical</button>
+            <button type="button" class="btn-ghost preset" data-preset="landscaping">Landscaping</button>
+            <button type="button" class="btn-ghost preset" data-preset="painting">Painting</button>
+            <button type="button" class="btn-ghost preset" data-preset="moving">Moving</button>
+          </div>
+          <p class="sample-note"><strong>Sample prices only — not market rates.</strong></p>
+
+          <div class="fields">
+            <div class="field">
+              <label for="businessName">Business name</label>
+              <input id="businessName" name="businessName" type="text" autocomplete="off" maxlength="120" placeholder="e.g. Example Electric Co." aria-describedby="businessName-hint">
+              <p class="hint" id="businessName-hint">Appears at the top of the quote. Leave it blank to print a generic heading.</p>
+            </div>
+            <div class="field">
+              <label for="clientName">Client name</label>
+              <input id="clientName" name="clientName" type="text" autocomplete="off" maxlength="120" placeholder="e.g. Example client" aria-describedby="clientName-hint">
+              <p class="hint" id="clientName-hint">Who the quote is for. Stays in this tab.</p>
+            </div>
+            <div class="field full">
+              <label for="projectTitle">Project</label>
+              <input id="projectTitle" name="projectTitle" type="text" autocomplete="off" maxlength="180" placeholder="e.g. Kitchen and living room electrical update" aria-describedby="projectTitle-hint">
+              <p class="hint" id="projectTitle-hint">A short title for the work.</p>
+            </div>
+            <div class="field">
+              <label for="issueDate">Issue date</label>
+              <input id="issueDate" name="issueDate" type="date" aria-describedby="issueDate-hint">
+              <p class="hint" id="issueDate-hint">The date shown on the quote. Valid until is calculated from it.</p>
+            </div>
+            <div class="field">
+              <label for="validityDays">Valid for (days)</label>
+              <input id="validityDays" name="validityDays" type="number" min="1" max="365" step="1" value="30" aria-describedby="validityDays-hint">
+              <p class="hint" id="validityDays-hint">Valid until = issue date + this many days.</p>
+            </div>
+            <div class="field">
+              <label for="taxRate">Tax rate (%)</label>
+              <input id="taxRate" name="taxRate" type="number" min="0" max="30" step="0.01" value="8.25" aria-describedby="taxRate-hint">
+              <p class="hint" id="taxRate-hint">Example values are assumptions; local tax rules vary.</p>
+            </div>
+            <div class="field">
+              <label for="depositPct">Deposit (%)</label>
+              <input id="depositPct" name="depositPct" type="number" min="0" max="100" step="0.01" value="25" aria-describedby="depositPct-hint">
+              <p class="hint" id="depositPct-hint">A percentage of the total, not the subtotal.</p>
+            </div>
+            <div class="field full">
+              <label for="notes">Notes</label>
+              <textarea id="notes" name="notes" rows="2" maxlength="600" placeholder="e.g. Final price may change if scope changes." aria-describedby="notes-hint">Final price may change if scope changes.</textarea>
+              <p class="hint" id="notes-hint">Plain text shown on the quote. Not legal or tax advice.</p>
+            </div>
+          </div>
+
+          <div class="line-items-head">
+            <h3>Line items</h3>
+            <button type="button" id="add-line" class="btn-ghost">Add line item</button>
+          </div>
+
+          <div id="line-items" class="line-items" aria-live="polite">
+            <div class="line-item" data-line>
+              <div class="line-fields">
+                <div class="field line-desc">
+                  <label for="line-description-0">Description</label>
+                  <input id="line-description-0" name="description" type="text" maxlength="160" placeholder="e.g. Replace receptacles">
+                </div>
+                <div class="field">
+                  <label for="line-qty-0">Quantity</label>
+                  <input id="line-qty-0" name="qty" type="number" min="0" step="0.01" value="3">
+                </div>
+                <div class="field">
+                  <label for="line-unit-0">Unit</label>
+                  <select id="line-unit-0" name="unit">
+                    <option value="each">each</option>
+                    <option value="hour">hour</option>
+                    <option value="day">day</option>
+                    <option value="job">job</option>
+                    <option value="sq ft">sq ft</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="line-unitPrice-0">Unit price (USD)</label>
+                  <input id="line-unitPrice-0" name="unitPrice" type="number" min="0" step="0.01" value="150">
+                </div>
+                <div class="field">
+                  <label for="line-markupPct-0">Markup (%)</label>
+                  <input id="line-markupPct-0" name="markupPct" type="number" min="0" max="500" step="0.01" value="20">
+                </div>
+                <div class="field line-actions">
+                  <button type="button" class="btn-ghost remove-line">Remove</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p id="form-errors" class="form-error" role="alert" aria-live="polite"></p>
+        </form>
+
+        <aside class="panel output" aria-labelledby="quote-title">
+          <div class="output-head">
+            <h2 id="quote-title">Your quote</h2>
+            <button type="button" id="print-quote" class="btn-primary">Print or save as PDF</button>
+          </div>
+          <p class="hint">Use your browser's print dialog to print or save as PDF.</p>
+          <div id="quote-preview" class="quote-preview" aria-live="polite"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="pro" class="pro section" aria-labelledby="pro-title">
+      <h2 id="pro-title">Pro pack (planned)</h2>
+      <p>A Pro pack is planned at <strong>$19 one-time</strong> for later, but it is <strong>not yet available</strong>. No payment is taken on this page, and this page does not collect your email. This is a waitlist placeholder only — it does not sign you up, collect your email, or take payment.</p>
+      <div class="pro-actions">
+        <button type="button" id="pro-button" class="btn-ghost">Pro pack — not yet available</button>
+      </div>
+      <p id="pro-status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="how" class="prose" aria-labelledby="include-title">
+      <h2 id="include-title">What should a contractor quote include?</h2>
+      <p>A useful quote states the scope, itemizes the work, shows how the total was reached, and says how long the price stands. The parts this tool builds are listed below. Example amounts come from the sample electrical quote below; sample prices only — not market rates.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Component</th>
+              <th scope="col">What it controls</th>
+              <th scope="col">Example (sample only)</th>
+              <th scope="col">Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Line description</td><td>The work being quoted</td><td>Replace receptacles</td><td>One job per line; required.</td></tr>
+            <tr><td>Quantity</td><td>How much</td><td>3</td><td>Greater than 0.</td></tr>
+            <tr><td>Unit</td><td>How the quantity is measured</td><td>each</td><td>job, hour, day, each or sq ft.</td></tr>
+            <tr><td>Unit price (USD)</td><td>Price per unit</td><td>$150.00</td><td>Sample price only — not a market rate.</td></tr>
+            <tr><td>Labour and materials</td><td>Where the cost comes from</td><td>Replace receptacles (each) vs Paint and supplies (job)</td><td>Enter labour and materials as separate lines; there is no separate switch.</td></tr>
+            <tr><td>Markup (%)</td><td>A percentage added to quantity × unit price</td><td>20%</td><td>0–500.</td></tr>
+            <tr><td>Subtotal</td><td>Sum of line amounts</td><td>$719.98</td><td>Before tax.</td></tr>
+            <tr><td>Tax (%)</td><td>Percentage of subtotal</td><td>8.25%</td><td>Assumption for the example; local rules vary.</td></tr>
+            <tr><td>Total</td><td>Subtotal + tax</td><td>$779.38</td><td></td></tr>
+            <tr><td>Deposit (%)</td><td>Percentage of the total payable up front</td><td>25%</td><td>Assumption for the example.</td></tr>
+            <tr><td>Balance</td><td>Total − deposit</td><td>$584.53</td><td></td></tr>
+            <tr><td>Valid until</td><td>Issue date + validity days</td><td>2027-01-31</td><td>30 days in this example.</td></tr>
+            <tr><td>Notes</td><td>Free-text terms on the quote</td><td>Final price may change if scope changes.</td><td>Not legal or tax advice.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="steps-title">How to write a contractor quote in 3 steps</h2>
+      <ol>
+        <li>Enter your business name, client, project title, issue date and validity.</li>
+        <li>Add each line of work: description, quantity, unit, unit price and markup. Set the tax rate, deposit and notes.</li>
+        <li>Check the totals, then choose Print or save as PDF in your browser's print dialog. The printout includes the estimate-only note.</li>
+      </ol>
+
+      <h2 id="example-title">Example quote</h2>
+      <p>This is the Electrical example with a 30-day validity, an 8.25% tax rate and a 25% deposit. Prices, tax and deposit are assumptions for the example; local rules and your own terms may differ.</p>
+      <pre class="example-quote">Example Electric Co.
+Client: Example client
+Project: Kitchen and living room electrical update
+Issue date: 2027-01-01
+Valid until: 2027-01-31
+
+1. Replace receptacles
+   3 each × $150.00 = $450.00
+   Markup 20% = $90.00
+   Line total = $540.00
+2. Install ceiling fan
+   2 each × $89.99 = $179.98
+   Markup 0% = $0.00
+   Line total = $179.98
+
+Subtotal = $540.00 + $179.98 = $719.98
+Tax (8.25%) = $719.98 × 0.0825 = $59.39835 → $59.40 (rounded to cents, half-up)
+Total = $719.98 + $59.40 = $779.38
+Deposit (25%) = $779.38 × 0.25 = $194.845 → $194.85 (rounded to cents, half-up)
+Balance = $779.38 − $194.85 = $584.53
+
+Sample prices only — not market rates.
+Estimate only — not a binding quote, and not legal or tax advice.</pre>
+
+      <h2 id="does-title">What this tool does — and does not do</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">It does</th><th scope="col">It does not</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Turns the form into an itemized quote with line amounts, subtotal, tax, total, deposit and balance.</td><td>Create a binding contract or give legal or tax advice.</td></tr>
+            <tr><td>Applies markup to each line and tax to the subtotal.</td><td>Upload or store your data.</td></tr>
+            <tr><td>Loads six trade examples with sample prices.</td><td>Take payment or collect your email.</td></tr>
+            <tr><td>Prints or saves the quote as a PDF through the browser's print dialog.</td><td>Use a language model, an API or any network request.</td></tr>
+            <tr><td>Runs in your browser with no signup.</td><td>Verify that your prices match your market.</td></tr>
+            <tr><td></td><td>Save a draft across a refresh.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <h2 id="faq-title">Frequently asked questions</h2>
+
+      <details>
+        <summary>Is this contractor quote generator free? Do I need an account?</summary>
+        <p>It is free to use now, and no account or signup is needed. A Pro pack is planned at a one-time price for later, but it is not yet available; the planned price is shown in the Pro pack section. This page takes no payment and does not collect your email.</p>
+      </details>
+
+      <details>
+        <summary>Is the quote legally binding? Is this legal or tax advice?</summary>
+        <p>No. The result is an estimate only — not a binding quote, and not legal or tax advice. Check local licensing, insurance and tax requirements, and have a qualified professional check anything you plan to send to a client.</p>
+      </details>
+
+      <details>
+        <summary>What should a contractor quote include?</summary>
+        <p>A clear scope, line items with quantity, unit and unit price, labour and materials separated where useful, markup, tax, deposit, a validity date and any payment terms. The table above walks through each part.</p>
+      </details>
+
+      <details>
+        <summary>Where does my data go? Does it upload my client's details?</summary>
+        <p>Nothing is uploaded. The form runs in this browser tab; client names, prices and notes stay on this device. Refreshing or closing the tab clears everything — print or save the quote if you need a copy.</p>
+      </details>
+
+      <details>
+        <summary>Are the preset prices market rates?</summary>
+        <p>No. The six trade examples use sample prices only — not market rates. They are starting points; edit every quantity and price for your own job.</p>
+      </details>
+
+      <details>
+        <summary>Can I edit the line items, tax rate, deposit and markup?</summary>
+        <p>Yes. Add or remove line items, and edit descriptions, quantities, units, prices and markup before you print. You can also change the tax rate, deposit, validity period and notes.</p>
+      </details>
+
+      <details>
+        <summary>Is the quote written by a language model?</summary>
+        <p>No. Every total is simple arithmetic on the numbers you enter; the tool does not use a language model, an API or any network request.</p>
+      </details>
+
+      <details>
+        <summary>Does it create a PDF file?</summary>
+        <p>It prints through your browser. Use the Print or save as PDF option in your browser's print dialog to keep a copy.</p>
+      </details>
+
+      <details>
+        <summary>Does it save my work if I refresh the page?</summary>
+        <p>No. This version does not store data: refreshing or closing the tab clears the form. Print or save the quote first if you need to keep it.</p>
+      </details>
+
+      <details>
+        <summary>What trades are the examples for?</summary>
+        <p>Cleaning, plumbing, electrical, landscaping, painting and moving. Each example has at least two line items, and every price is a sample.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <p>Independent tool. <strong>Estimate only — not a binding quote, and not legal or tax advice.</strong> This page does not upload or store your data; refreshing clears the form.</p>
+      <p>Page updated January 1, 2027.</p>
+    </div>
+  </footer>
+
+  <script src="examples.js"></script>
+  <script src="calc.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
