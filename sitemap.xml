@@ -1,10 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Candidate C / Contractor Quote Generator — single-page static site.
+<!-- Candidate C / Contractor Quote Generator — homepage + 4 legal pages.
      Site base URL (GitHub Pages project path; no trailing slash):
      https://gor6710.github.io/contractor-quote-generator/ -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gor6710.github.io/contractor-quote-generator/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://gor6710.github.io/contractor-quote-generator/contact/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://gor6710.github.io/contractor-quote-generator/refund/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://gor6710.github.io/contractor-quote-generator/terms/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://gor6710.github.io/contractor-quote-generator/privacy/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>
