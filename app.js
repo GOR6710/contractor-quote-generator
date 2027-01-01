@@ -339,7 +339,7 @@
   });
   proButton.addEventListener('click', function () {
     proStatus.textContent =
-      'Pro has not launched yet. This page takes no payment and does not collect your email.';
+      'Pro has not launched yet. This page takes no payment. The waitlist link opens your own email app.';
   });
 
   field('issueDate').value = todayLocal();
